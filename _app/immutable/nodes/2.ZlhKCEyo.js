@@ -1,0 +1,1 @@
+import{P as e,f as t,h as n}from"../chunks/DjG6j7Mj.js";import"../chunks/xihTtKlq.js";function r(r){e(),t(r,n(`Meander`))}export{r as component};
